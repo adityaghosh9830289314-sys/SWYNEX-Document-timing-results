@@ -1,0 +1,3 @@
+INPUT data/synthetic-missing.csv
+REJECTED: line 2: input_b is missing
+Simulation not run.

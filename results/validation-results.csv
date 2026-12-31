@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (16 supplied rows),"16 rows, 0 mismatches","16 rows, 0 mismatches",PASS,results/T01_normal.log
+T02,Missing input_b,Rejected; value not filled in,Rejected: line 2: input_b is missing,PASS,results/T02a_missing.log
+T02b,Empty file (header only),Rejected,Rejected: file has no data rows,PASS,results/T02b_empty.log
+T03,Constraint violation: input_a=2,Rejected as non-binary,Rejected: line 2: input_a='2' is not 0 or 1,PASS,results/T03_nonbinary.log
+T04,Checker self-test: deliberately wrong expected value,1 mismatch reported,1 mismatch reported,PASS,results/T04_wrong_expected.log

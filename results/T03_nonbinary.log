@@ -1,0 +1,3 @@
+INPUT data/synthetic-nonbinary.csv
+REJECTED: line 2: input_a='2' is not 0 or 1
+Simulation not run.

@@ -1,0 +1,20 @@
+INPUT data/practice-data.csv
+VCD info: dumpfile results/T01_normal.vcd opened for output.
+ROW 1 t=5000 reset=0 enable=0 a=0 b=0 expected=0 observed=0 PASS
+ROW 2 t=15000 reset=0 enable=0 a=0 b=1 expected=0 observed=0 PASS
+ROW 3 t=25000 reset=0 enable=0 a=1 b=0 expected=0 observed=0 PASS
+ROW 4 t=35000 reset=0 enable=0 a=1 b=1 expected=0 observed=0 PASS
+ROW 5 t=45000 reset=0 enable=1 a=0 b=0 expected=0 observed=0 PASS
+ROW 6 t=55000 reset=0 enable=1 a=0 b=1 expected=0 observed=0 PASS
+ROW 7 t=65000 reset=0 enable=1 a=1 b=0 expected=0 observed=0 PASS
+ROW 8 t=75000 reset=0 enable=1 a=1 b=1 expected=1 observed=1 PASS
+ROW 9 t=85000 reset=1 enable=0 a=0 b=0 expected=0 observed=0 PASS
+ROW 10 t=95000 reset=1 enable=0 a=0 b=1 expected=0 observed=0 PASS
+ROW 11 t=105000 reset=1 enable=0 a=1 b=0 expected=0 observed=0 PASS
+ROW 12 t=115000 reset=1 enable=0 a=1 b=1 expected=0 observed=0 PASS
+ROW 13 t=125000 reset=1 enable=1 a=0 b=0 expected=0 observed=0 PASS
+ROW 14 t=135000 reset=1 enable=1 a=0 b=1 expected=0 observed=0 PASS
+ROW 15 t=145000 reset=1 enable=1 a=1 b=0 expected=0 observed=0 PASS
+ROW 16 t=155000 reset=1 enable=1 a=1 b=1 expected=0 observed=0 PASS
+SUMMARY total=16 fail=0
+src/tb_controller.v:25: $finish called at 160000 (1ps)

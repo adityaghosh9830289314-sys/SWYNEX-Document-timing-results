@@ -1,0 +1,3 @@
+INPUT data/synthetic-empty.csv
+REJECTED: file has no data rows
+Simulation not run.

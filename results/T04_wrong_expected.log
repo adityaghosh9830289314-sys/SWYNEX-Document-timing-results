@@ -1,0 +1,5 @@
+INPUT data/synthetic-wrong-expected.csv
+VCD info: dumpfile results/T04_wrong_expected.vcd opened for output.
+ROW 1 t=5000 reset=1 enable=0 a=0 b=0 expected=1 observed=0 FAIL
+SUMMARY total=1 fail=1
+src/tb_controller.v:25: $finish called at 10000 (1ps)

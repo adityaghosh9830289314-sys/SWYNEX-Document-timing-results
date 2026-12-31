@@ -1,0 +1,51 @@
+$date
+	Thu Dec 31 13:59:06 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_controller $end
+$var wire 1 ! y $end
+$var reg 1 " enable $end
+$var reg 1 # exp_y $end
+$var reg 1 $ input_a $end
+$var reg 1 % input_b $end
+$var reg 1 & reset $end
+$var reg 1024 ' vcd [1023:0] $end
+$var reg 1024 ( vfile [1023:0] $end
+$var integer 32 ) fails [31:0] $end
+$var integer 32 * i [31:0] $end
+$var integer 32 + n [31:0] $end
+$scope module dut $end
+$var wire 1 " enable $end
+$var wire 1 $ input_a $end
+$var wire 1 % input_b $end
+$var wire 1 & reset $end
+$var wire 1 ! y $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1 +
+b0 *
+b0 )
+b11100100110010101110011011101010110110001110100011100110010111101010100001100000011010001011111011101110111001001101111011011100110011101011111011001010111100001110000011001010110001101110100011001010110010000101110011101100110010101100011 (
+b11100100110010101110011011101010110110001110100011100110010111101010100001100000011010001011111011101110111001001101111011011100110011101011111011001010111100001110000011001010110001101110100011001010110010000101110011101100110001101100100 '
+1&
+0%
+0$
+1#
+0"
+0!
+$end
+#5000
+b1 )
+#10000
+b1 *
